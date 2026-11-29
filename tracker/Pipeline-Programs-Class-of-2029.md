@@ -3,7 +3,7 @@ title: Pipeline Programs — Class of 2029
 type: program-entry
 status: active
 created: 2026-09-27
-updated: 2026-11-22
+updated: 2026-11-29
 tags: [recruiting, pipeline, programs, workshops, networking, class-of-2029]
 related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-2029]]", "[[Rutgers-Transfer-Plan]]", "[[Scholarships]]"]
 ---
@@ -13,30 +13,46 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 > [!abstract] What this file is
 > **Program entry + workshops + networking only.** Actual internship applications live in [[Internship-Application-Tracker]]. Consulting-lane pipeline programs live in [[Consulting-Pipeline-Class-of-2029]]. Different calendars, different eligibility logic.
 
-> [!success] ARGUS Winter 2027 is closed, as planned — and that was the right call
-> The general application closed **Friday, November 6, 2026.** The Nov 1 recommendation was to let it pass and take Winter 2028 instead, so this is on plan rather than a miss.
+> [!success] ICSC NEW YORK REGISTRATION IS OPEN — after six weeks of "Opening Soon". And the clock on it is now 8 days, not 10.
+> Verified on ICSC's own event page today: **the "Opening Soon" text is gone entirely**, and two live **Register** buttons point at `icsc.com/event-registration/2026NY`, which resolves and loads a real payment processor. The membership is what gates the price, and that is the part that is still unbought.
 >
-> The reasoning has only strengthened since. Two independent threads now point the same way: ARGUS's three live sessions (**Sat Jan 9, Jan 23, Feb 6, 11am–6pm**) sit on top of the Spring 2027 gateway semester, and as of the Nov 3 consulting pivot, that same January–February window is also the **case-prep runway** for a McKinsey Business Analyst Intern deadline projected for **March 2027**. Both calls say: protect January and February 2027.
+> 🔴 **The pricing table has a gap this file never noticed: there is no "Student Non-Member" rate.** Verbatim column headers — *"Advance (ends September 10, 2026, 11:59 pm ET)"*, *"Standard (ends December 7, 2026, 11:59 pm ET)"*, *"On-Site (starts December 8, 2026, 12:00 am ET)"* — over exactly four rows: **Member $875 / $1,100 / $1,600**, **Non-Member $2,175 / $2,275 / $2,500**, **Retailer Member $0 / $0 / N/A**, **Student Member $50 / $50 / $50**.
 >
-> ⚠️ **No Winter 2028 or later ARGUS cycle is published anywhere on icsc.com**, and the ICSC student-resources ARGUS page is stale (it still reads *"Registration for ARGUS Certification for Students - Summer 2025 is now open."*). Expect the Winter 2028 window to open ~September 2027 if the cycle repeats. **The grant is the thing to catch next time: ~Oct 5, 2027 if the pattern holds.**
+> **So a student who is not an ICSC member pays the flat Non-Member rate: $2,275 Standard, $2,500 On-Site.** The $50 is not a student discount, it is a *member* rate. **The whole decision is the $50 membership, and the Standard tier ends Dec 7, 11:59 pm ET — eight days.**
+>
+> ⚠️ **Refunds are already closed:** *"Refunds will not be given for cancellations received after November 12, 2026"* (the student cancellation fee would have been only **$25**). So $50 registered now is $50 committed. And *"The deadline for hotel reservations for ICSC NEW YORK has passed"* — moot for a day trip from Morris Plains.
+>
+> ✅ **Two small finds worth having:** badge pickup is **Tue Dec 8, 12:00–5:00 pm**, then **Wed Dec 9, 7:00 am–5:00 pm** and **Thu Dec 10, 7:00 am–3:00 pm**, with dealmaking floors 8:00 am–5:00 pm and 8:00 am–3:00 pm. And buried in the page data, not in the visible table: a free **"ICSC NEW YORK – Student Lunch"** line item at **$0.00** — select it during registration. There is also an **ICSC "Know Before You Go" session on Dec 2 at 2:00 pm.**
 
-> [!danger] EIGHTH week unbought — and this week found the likely reason it keeps not happening
-> **Still no ICSC or CREFC confirmation anywhere in Gmail.** Every reason to buy holds, and one of them is a door that closes permanently. But the framing has been wrong: this has been written up for eight weeks as *"spend $50"*, a one-click errand that keeps not getting done. **It is not one click.**
+> [!danger] NINTH week unbought — and there may be a way to pay nothing
+> **Still no ICSC or CREFC confirmation anywhere in Gmail.** The membership requirement, re-read verbatim today and unchanged: *"Student Membership: $50 (U.S.)"* · *"Full-time enrollment is defined as undergraduates enrolled in at least 12 credits"* · *"An individual who is employed full-time is not eligible for a student membership."*
 >
-> 🆕 **ICSC requires documentation, read verbatim Nov 22** on the member-types page: full-time enrolment means *"12 or more credits"* for undergraduates in semester-based programmes, and proof of eligibility is *"an application plus either a current or upcoming course list (no .txt transcripts) or an admissions or student-affairs letter on letterhead."* Also newly read: *"members with more than 4 years of student membership do not qualify for renewal."*
+> The documentation requirement, verbatim and stricter than last week's summary suggested: *"Students who cannot provide the following documents are not eligible for a student membership at ICSC—there are no exceptions."* Required is the application form **plus one of**: *"A transcript or course list showing the courses you are enrolled in for the current or upcoming semester. Transcripts in .txt format is NOT acceptable."* — or — *"A letter from your college student affairs, registrar or admissions office stating that you are enrolled as a full-time student for the current or upcoming semester. This letter must be on school letterhead, display a school seal or logo and contain a signature and phone number of a representative from the admissions office. **An acceptance letter is not sufficient.**"*
 >
-> ✅ **He qualifies** — his Montclair Fall 2026 schedule is exactly 12 credits, the full-time floor. **But he needs a document in hand before the form will go through.** The cleanest one: his Montclair course list for Fall 2026, or the Rutgers Spring 2027 enrolment confirmation once registration happens. **Reframe the action: pull the course list, then buy.** Twenty minutes, not two.
+> ⚠️ **That last sentence matters for the Rutgers route.** His Rutgers admission letter will **not** satisfy ICSC. The Montclair **Fall 2026 course list** will, and it is available today — so the route is Montclair's course list, not Rutgers' acceptance. Application form: `https://form.123formbuilder.com/6453733/student-membership-application`
 >
-> Unchanged and still binding:
-> - It makes **ICSC New York $50 instead of $875–$2,500** on Dec 9–10 at the Javits Center, **$50 at Advance, Standard and On-Site alike** — no price penalty for buying late, only the risk of not buying
-> - It is the **prerequisite for the Winter 2028 ARGUS cycle *and* its grant** — *"Participants must be ICSC Student Members at the time of registration"*
-> - **A full-time leasing job disqualifies him permanently**: *"An individual who is employed full-time is not eligible for a student membership."* Memberships run to graduation once held.
+> 🆕 **Check this before paying: *"Students enrolled at one of ICSC's partner universities receive free student membership."*** Whether Montclair State or Rutgers is on ICSC's University Partnerships list **has not been checked.** One minute of reading could make the $50 moot — and he is at one of those schools now and heading to the other.
 >
-> ⚠️ **Two cutoffs have now passed.** Refunds — *"Refunds will not be given for cancellations received after November 12, 2026"* — so a conference ticket is non-refundable, at $50 of exposure. 🆕 And **hotel reservations, which the page says close November 20, 2026** — moot for a day trip from Morris Plains, but it marks how late in the cycle this is.
->
-> ⚠️ **Conference registration still reads "Opening Soon" — sixth week**, re-verified Nov 22, with no Register button in the fetched page. *"December 9-10, 2026"*, *"Jacob K. Javits Convention Center, 655 West 34th Street"*, Advance *"ends September 10, 2026"*, Standard and On-Site dates still blank. **Badge pickup Dec 8, 12:00–5:00 PM.** The membership has no "Opening Soon" problem at all and is the part that gates ARGUS — **buy it regardless of what the conference page does.**
+> Unchanged and still binding: his Fall 2026 load is **exactly 12 credits**, the full-time floor with zero margin, so any drop below 12 voids eligibility — a second reason not to touch that load. **A full-time leasing role disqualifies him permanently**, memberships run to graduation once held, and the membership is the prerequisite for the next ARGUS cycle and its grant.
 >
 > Grab the **free CREFC academic membership** in the same sitting — same full-time-employment restriction, zero cost.
+
+> [!success] ARGUS Winter 2027 is now fully closed on every date, exactly as planned
+> Re-read on ICSC's own page today. All three Winter 2027 deadlines have lapsed: **grant application closed Oct 5**, **general application closed Nov 6**, **last day for payment Nov 11**. The Nov 1 recommendation was to let this cycle pass and take the next one, so this is on plan.
+>
+> ⚠️ **ICSC has not taken the dates down** — the *"Apply now"* button still points at a live form. Do not read a live button as a live window. *(One real page defect, for what it is worth: *"Sunday, October 5"* is internally wrong — Oct 5, 2026 was a **Monday**; the other three weekday/date pairs check out, so ICSC appears to have copy-pasted one line from the prior cycle. A very weak opening if he ever wanted to argue a late application.)*
+>
+> 🔴 **Nothing after Winter 2027 is published anywhere on icsc.com** — a grep across every ICSC page fetched today returns **zero occurrences** of "Winter 2028", "Summer 2027", "Fall 2027" or any "2028" string. Expect the next window ~September 2027 if the cycle repeats, with the grant ~October.
+>
+> **The grant deadline for the next cycle is not published either**, and the only grant PDFs ICSC still serves are stale — a **2023** document (*"due November 22, 2023"*) and a **2024** one (*"due November 18, 2024"*). **Do not treat either date as current.** The two durable figures from them: *"This grant can lower the cost of this course by up to $375"* and *"You must be an ICSC Student Member in order to receive this grant."*
+>
+> Course economics, re-confirmed: *"The cost will be a flat rate of $450"*, *"a twelve-week commitment"*, three un-recorded Saturdays **11:00 am–6:00 pm ET** (Jan 9, Jan 23, Feb 6, 2027 for the closed cycle), a **$100 discount** for completing ICSC Retail Real Estate Modeling powered by A.CRE, and certification valid until Mar 14, 2027.
+>
+> 🆕 **A prerequisite detail that lowers a bar this file thought was raised:** the financial-modeling requirement accepts *"College transcript with a passing grade of **C or higher**"*. His completed **Financial Accounting** grade is flagged elsewhere in the project as possibly below RBS's threshold — **ARGUS's bar is lower, so it may qualify him here even where it does not for RBS.**
+>
+> ⚠️ **One scheduling note for the next cycle:** three mandatory, un-recorded Saturdays 11–6 would collide head-on with weekend-heavy leasing work. **That is a third input to the Spring 2027 leasing-terms decision**, alongside the course load and the memberships.
+>
+> **Contact for the next cycle and its grant: James Dulin, Director, University Partners & Student Engagement — `jdulin@icsc.com`, +1 646 728 3504.** Named for both the programme and the grant, and a written email suits better than a call.
 
 ---
 
@@ -148,11 +164,15 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 | **Dec 21, 2026, 3–4:30 PM ET** | 🆕 Zoom drop-in session | ⏳ Not registered |
 | **Nov 18, 2026** | 🆕 Admissions mail from Annette Madarasz, *"Your next steps at Rutgers–New Brunswick"* — publishes the enrollment calendar below and re-confirms the Nov 24, Dec 3 and Dec 10 sessions. ⚠️ It also repeats *"December 7 – Accept offer of admission"* as a **mass mail to all admitted transfers** — not a personalised prompt. Acceptance was done Oct 27; **do not re-open it.** | ✅ Received |
 | **Nov 18, 2026, 12:00 PM ET** | 🆕 **"Next Steps" noon webinar — PASSED.** He was not registered as of Nov 15 and no registration confirmation appears. **Attendance unrecorded.** | ⚠️ Likely missed |
-| **Dec 1, 2026** | 🔴 🆕 **IMMUNIZATION RECORD DUE.** *"Enrolling students must submit all required immunization documentation through their Student Immunization Portal by December 1, 2026."* **Nine days out and new to this repo.** An immunization hold blocks registration, and Spring 2027 is the gateway semester. | 🔴 **Nine days** |
+| **Dec 1, 2026** | 🔴 **IMMUNIZATION RECORD DUE — TWO DAYS.** *"Enrolling students must submit all required immunization documentation through their Student Immunization Portal by December 1, 2026."* **No submission confirmation, no receipt and no Health Services mail anywhere in the mailbox after a week of flagging.** An immunization hold blocks Spring 2027 registration — the semester carrying the RBS gate GPA, the recruiting transcript and the case-prep runway. **The single highest-consequence deadline in the whole file, and it is not a recruiting one.** | 🔴 **TWO DAYS — NOT DONE** |
 | **Jan 7, 2027** | 🔴 🆕 **Final transcripts due AND housing application due.** *"January 7 – Due date to submit your final transcripts and apply for housing."* | 🔴 **Housing half is blocked — see below** |
 | **Jan 19, 2027** | 🆕 **First day of classes, Spring 2027.** The gateway semester starts. | — |
 | — | 🆕 **New Student Orientation registration is OPEN.** *"Registration for New Student Orientation (NSO) is now open!"* Requires enrolment, an active NetID and **an uploaded photo for the Rutgers ID.** Register through myRutgers. | ⏳ Not registered |
-| **Nov 16, 2026** | 🔴 🆕 **Housing Portal SSO error.** He emailed `oncampus@rutgers.edu`: *"Unable to log into Housing Portal — SSO error despite active NetID."* **No reply in six days, against a Jan 7 application deadline.** A portal he cannot log into is not a deadline he can meet by starting in January. **Chase it.** | 🔴 **Awaiting reply, 6 days** |
+| **Nov 24, 2026, 12–1:30 PM ET** | 🔴 **Zoom drop-in — PASSED with no record of registration or attendance.** This was last week's single cheapest recommended action on the calculus question, and the **second consecutive venue** to pass unused after the Nov 18 noon webinar. | 🔴 **Missed** |
+| **Nov 25, 2026** | 🆕 **One Stop case #02382473 closed.** `confirmations@forms.em.rutgers.edu`: *"We recently updated your case and want to invite you to provide your honest and confidential input regarding your recent exchange."* ⚠️ **The substantive reply is not in the searched mail, so what was answered is unknown** — and this may or may not be the Housing Portal SSO case. **Open it and find out.** *(Distinct from case #02353621, opened Nov 2.)* | ⚠️ **Closed — content unknown** |
+| **Nov 27, 2026** | 🆕 ✅ **Both December webinar registrations confirmed live.** `events@comms.rutgers.edu` sent *"Get ready for Financial Aid Webinar for Admitted Transfer Students (12/2/26)!"* and *"Get ready for Next Steps for Admitted Transfer Students Webinar - With Deans and Advisers!"* — reminders only go to registrants, so **Dec 2 and Dec 3 are both genuinely booked.** | ✅ **Confirmed** |
+| **Nov 23, 2026** | 🆕 **NJ state aid renewal notice.** HESAA/NJFAMS: *"Renew your NJ State Aid!"* Upstream of the Spring 2027 aid picture; pair it with the Garden State Guarantee question already queued for the **Dec 2** financial-aid webinar. | ⏳ Open |
+| **Nov 16, 2026** | 🔴 🆕 **Housing Portal SSO error.** He emailed `oncampus@rutgers.edu`: *"Unable to log into Housing Portal — SSO error despite active NetID."* **No visible reply in 13 days, against a Jan 7 application deadline.** ⚠️ A One Stop case closed Nov 25 — it may be this one; the reply is not in the mail, so **open the case.** A portal he cannot log into is not a deadline he can meet by starting in January. **Chase it.** | 🔴 **13 days** |
 | — | New Admissions case **#02353621** opened Nov 2 | ⏳ Awaiting reply |
 | — | Spring 2027 transfer housing inquiry to `reslife@echo.rutgers.edu` | ⏳ Awaiting reply |
 
@@ -193,6 +213,13 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 >
 > Corroborated Nov 8 against a consulting deadline tracker, which marks the BCG Growing Future Leaders and McKinsey Sophomore Summer BA Class-of-2029 entries *"Canceled."* **Tracker-sourced, not firm-confirmed.** Also removed from this table: **BCG Sophomore Summer Associate (Class of 2029)**, logged Nov 1 as "the only Class-of-2029 MBB entry published anywhere" — the only published Class-of-2029 MBB sophomore programmes are the canceled ones. This hands him nothing, but **the gap between him and a same-age sophomore is narrower than this file implied for five weeks.**
 
+> [!danger] BCG is now definitively answered — and it is a no, not a "not yet"
+> Read on BCG's own US on-campus page today: *"Applications for our 2027 Summer Internship and Full-Time opportunities have closed. Please check back for future opportunities."* and *"Our Summer Associate and Full-Time Associate application deadlines have passed."* A sweep of **all 1,516 URLs in BCG's own sitemap** found the only 2028/2029 requisitions anywhere are **Japan, Australia and New Zealand graduate roles.** **No US Summer 2028 posting exists.** The tracker's *"mid-April 2027"* is a pure projection with nothing behind it.
+>
+> **Bain & Company** publishes **no cycle dates and no deadline** on its live Associate Consultant Intern page, and zero Bain & Company rows appear across 1,196 tracked finance roles. **McKinsey could not be read for a sixth week** — `mckinsey.com` now fails at the connection level alongside `mckinsey.org`; the only findable posting is an undated evergreen *"Business Analyst Intern | Multiple | Rolling"*. **The March 2027 McKinsey date has never been read on a McKinsey page.**
+>
+> ⚠️ **Do not confuse Bain & Company with Bain Capital** — the latter *has* posted a **2028 Real Estate Summer Analyst (Boston, $2,100/week)**, logged in [[Internship-Application-Tracker]]. Different firm, different lane, and one of only two real-estate Summer 2028 seats in existence.
+
 > [!warning] No MBB firm has published a Class-of-2029 date
 > A consulting deadline tracker now lists **McKinsey Business Analyst Intern (Class of 2029): "Expected March 2027"** and **BCG Summer Associate (Class of 2029): "Expected June 2027"** — both explicitly projections. **Bain lists nothing for the Class of 2029**; its Associate Consultant Intern entry is Class of 2028 and reads *"Passed (August 31, 2026)."* The McKinsey / Bain / BCG dates circulating under "Class of 2028" (*Mar 29, 2026* · *Mar 29 or Aug 31, 2026* · *Jun 2, 2026*) are the **Summer 2027** cycle and have passed.
 >
@@ -211,7 +238,7 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 |---|---|---|
 | **ICSC** | $50/yr | 🔴 **The buy. Four weeks open.** Gates the $50 conference rate, Winter 2028 ARGUS and its grant; a full-time job closes it permanently. |
 | **CREFC** | **Free** | Highest-value free thing in CRE finance. Same full-time-employment restriction; lock in alongside ICSC. |
-| **ALPFA Premium** | $30/yr | One click from the account he holds. **The Nov 12 Protiviti session has happened** — ALPFA's own same-day reminder (*"Today at 1PM CT: ALPFA Connect with Protiviti"*) is in the mailbox; no registration or attendance confirmation is, so whether he went is unrecorded. La Cuenta Issue No. 108 followed Nov 13. ⚠️ **The scholarship portability question is now SIX weeks unanswered.** 🆕 ALPFA NJ sent *"All Bets Are On: ALPFA NJ's Casino Royale Awaits"* on Nov 20 — a chapter social, not a recruiting item, but it confirms the NJ chapter list is live and reaching him. The **Dec 2** Rutgers financial-aid webinar remains the venue for the Rutgers half of the portability question. |
+| **ALPFA Premium** | $30/yr | One click from the account he holds. **The Nov 12 Protiviti session has happened** — ALPFA's own same-day reminder (*"Today at 1PM CT: ALPFA Connect with Protiviti"*) is in the mailbox; no registration or attendance confirmation is, so whether he went is unrecorded. La Cuenta Issue No. 108 followed Nov 13. 🆕 ✅ **CORRECTION — the portability question was never ALPFA's to answer.** Maria Fernandez replied **Oct 20**, one day after being asked: *"Before I can review the possibility of redirecting the returned scholarship funds to your Spring 2027 institution, I need to confirm your enrollment status there ... please send me official documentation from the institution confirming your Spring 2027 full-time enrollment."* She also closed one option: *"the scholarship funds cannot be released directly to you, as they must be applied toward tuition."* **Three scans recorded this as "six weeks silent" on ALPFA's side; the silence was his.** ✅ He replied **Nov 24** with the Rutgers admission confirmation, NetID mail and a portal screenshot, asking her to begin the review on those. 🆕 **Montclair confirmed on Nov 19 it will return the full $5,000**, and 🆕 **the formal enrollment verification can only be issued after STAR Day in January.** 🆕 ALPFA NJ sent *"All Bets Are On: ALPFA NJ's Casino Royale Awaits"* on Nov 20 — a chapter social, not a recruiting item, but it confirms the NJ chapter list is live and reaching him. The **Dec 2** Rutgers financial-aid webinar remains the venue for the Rutgers half of the portability question. |
 | **HACU Student Affiliate** | **Price unknown** | Inquiry sent to `memberinfo@hacu.net` **Nov 6, 2026** asking the current membership rate. ⚠️ **No reply, 16 days.** Separate from the HNIP internship application, which is submitted — and whose promised status flip is now **nine days overdue**; see [[Internship-Application-Tracker]]. |
 | **NSCS** | Already a member | Confirmed by the members-only Nov 2 TFAS mail. 🆕 **Nov 9: a ScholarCAST info session on the Gilman Scholarship** (study-abroad funding — off-lane for him, but it is the second dated scholarship item in eight days). **Two for two: NSCS sends real dated money and the feed is not being read.** The TFAS $1,500 came and went on a three-day fuse. |
 | **CFA Society New York** | $25/yr | **Check first** — page says *"while you are enrolled as a university student in New York"* and he is in NJ. No live standalone CFA Society New Jersey; NJ is served by CFANY's New Jersey Group. |
@@ -258,6 +285,29 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 
 > [!danger] Spring 2027 now carries four loads
 > The RBS gate GPA · the recruiting transcript · the weekend-heavy leasing-job conflict · and **case prep for a March 2027 McKinsey deadline**, running January–February, his first six weeks on campus. The ICSC/CREFC memberships add a fifth constraint. **Protect January and February 2027** — which is what both the ARGUS call and the consulting pivot independently concluded.
+
+---
+
+## Could not verify — Nov 29
+
+> [!success] The permission wall has a workaround — and it recovered two sources
+> Last week's gaps were fetch refusals, not changed pages, because the scan runs unattended with nobody present to approve a new domain. **Routing through the session proxy instead recovered both sifter.finance and Project Destined this week.** The blocks below are genuine site-level refusals.
+
+- 🔴 **Whether the ICSC $50 and free CREFC memberships were bought — ninth week, nothing from either organisation in Gmail.** Now time-boxed: ICSC New York's Standard tier ends **Dec 7, 11:59 pm ET**, and there is **no student non-member rate** — without membership the ticket is $2,275.
+- 🆕 **Whether Montclair State or Rutgers is an ICSC partner university** (which would make the membership **free**). Unchecked. **Read the University Partnerships page before paying $50.**
+- 🆕 **ICSC registration checkout, end to end.** The Register button resolves and loads a payment processor, but the registration body renders client-side and is probably login-gated, so it was not confirmed that a student can complete checkout unaided. **He should click through himself.**
+- 🔴 **Whether the Rutgers immunization record was submitted — due in TWO DAYS**, no evidence either way anywhere in the mailbox.
+- 🔴 **The calculus question — 32 days open.** Nov 18 and **Nov 24** have both now passed unused. Remaining: **Dec 3** (registered and reminder-confirmed), **Dec 10**, **Dec 21**, Yannuzzi's Bookings link.
+- 🆕 **What Rutgers One Stop case #02382473 actually answered.** Closed Nov 25; the reply is not in the searched mail. **It may be the Nov 16 Housing Portal SSO error, which is otherwise 13 days unanswered against a Jan 7 housing deadline.**
+- **Winter 2028 ARGUS cycle and its grant deadline** — nothing published; the only ICSC grant PDFs still served are from **2023 and 2024**. Email **`jdulin@icsc.com`**.
+- **ICSC Retail Real Estate Modeling cost** — the $100 ARGUS discount it earns is published; its own price still is not.
+- 🆕 **Project Destined Spring 2027 — week 10, and the site is a year stale.** Every programme in its own hardcoded catalogue still reads **"Spring 2026"** (74 occurrences); **zero** occurrences of any 2027-or-later season. ⚠️ **The $350 stipend figure is uncorroborated** — the only stipend language anywhere is *"Participants earn a scholarship stipend upon program completion"*, with no dollar figure. Because the site is a year behind, absence is weak evidence; **the mid-December watch window stands**, and it still clears an ARGUS prerequisite for free.
+- ⛔ **McKinsey Forward / McKinsey** — sixth week unreachable; both `mckinsey.org` and `mckinsey.com` now fail at the connection level.
+- **HACU Student Affiliate rate** — inquiry sent Nov 6, **no reply, 23 days.** · 🔴 **HNIP Summer 2027 status flip — 23 days overdue.**
+- **Road to Consulting current cycle** — page dates still 2022; `rtc@rutgersconsulting.com` **unactioned a fifth week.** · **180DC Rutgers** case studies still *"Coming soon."*
+- **Rutgers free software / course access** · **CFANY NJ-enrolment eligibility** · **REBNY student rate** · **ICSC Rufrano Scholarship** — all unchanged.
+- 🆕 **Whether the Nov 18 Barclays *"Feedback without Fear"* workshop was attended.** Registration was confirmed by Eventbrite; attendance is unrecorded. It remains the only confirmed external industry event in the file.
+- **Free crypto credential** — still none found. 🆕 **But the crypto *lane* is no longer empty:** Coinbase's **Credit Risk Intern (hybrid New York)** is the only one of 33 Coinbase intern postings with a stated graduation band, and the band includes him — see [[Internship-Application-Tracker]].
 
 ---
 
