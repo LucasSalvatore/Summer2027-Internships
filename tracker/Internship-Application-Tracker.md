@@ -3,7 +3,7 @@ title: Internship Application Tracker
 type: internship-tracker
 status: active
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-06
 tags: [recruiting, internships, tracker, class-of-2029]
 related: ["[[Pipeline-Programs-Class-of-2029]]", "[[Consulting-Pipeline-Class-of-2029]]", "[[Rutgers-Transfer-Plan]]"]
 ---
@@ -73,28 +73,69 @@ related: ["[[Pipeline-Programs-Class-of-2029]]", "[[Consulting-Pipeline-Class-of
 >
 > ⚠️ **Two things to note, neither fatal.** First, the Evercore submission is the **M&A New York Generalist** programme, not **Strategic Advisory: Real Estate**, which this file recommended as the first of two slots. Second, **only one Evercore confirmation exists** — Evercore allowed *"a maximum of two applications"* and the second appears unused. Both are now unrecoverable (the window closed Nov 15, non-rolling), so this is a note for the next multi-slot portal, not an action.
 
-> [!danger] Dates inside the next 30 days (Nov 29 – Dec 29)
+> [!success] THREE New York bulge-bracket 2028 seats are now open to him — and two of them have real deadlines
+> Last week this file could name exactly one (Barclays, undated). Read on the firms' own systems **Dec 6**:
+>
+> | Firm / Req | Location | Deadline | Band, verbatim | GPA |
+> |---|---|---|---|---|
+> | **Barclays — Banking Analyst (Coverage/M&A) 2028**, JR-0000137802 · **(Capital Markets)**, JR-0000137800 | New York City | **None published** (*"Date live: 11/23/2026"*) | *"a target graduation date toward an eligible degree within one year of conclusion of this internship"* | *"Ideally, you'll have A GPA of 3.2 or above"* |
+> | 🆕 **Wells Fargo — 2028 Investment Banking Summer Internship, Early Careers**, req **R-588577** | **NEW YORK, New York / CHARLOTTE, North Carolina** · *"Primary locations include Charlotte and New York"* | **24 Jan 2027** — firm-stated | *"Bachelor's degree with expected graduation in December 2028 or May/June 2029"* | None stated |
+> | 🆕 **Citi — Banking · Investment Banking, Summer Analyst, New York – US 2028**, req **261013038** | New York, New York | **Feb 01, 2027** (*"Anticipated Posting Close Date"*); posted *"Dec. 01, 2026"* | *"You are graduating between December 2028 and June 2029"* | *"and have a preferred GPA of 3.5 or above"* |
+>
+> ✅ **None of the three carries a class-standing clause evaluated at application time.** Barclays adds one new sentence this week — *"Join us during the summer of your penultimate year of university"* — which is the **relative** construction the third clause of the standing rule covers: for a Spring 2029 graduate, AY 2027–28 is the penultimate year, so Summer 2028 is the right summer. He is in.
+>
+> ⚠️ **Citi's 3.5 is "preferred," not required, and he is at ~3.52 — he clears it by 0.02.** Worth knowing before the Spring 2027 GPA reset, not a reason to skip it.
+>
+> 🔴 **Barclays is still the one to do first, because it is still undated.** Confirmed live Dec 5 with an active *"Apply for job"* button and no closing date anywhere on the requisition. Jefferies closed in exactly this shape nine days ago.
+
+> [!danger] Wells Fargo is NOT Houston-only, and last week's "decide whether off-geography is worth a slot" was the wrong question
+> Four 2028 Investment Banking Summer Internship requisitions exist on Wells Fargo's own board, not one:
+>
+> | Req | Location | Posting End Date | Pay |
+> |---|---|---|---|
+> | **R-588577** | **New York / Charlotte** | **24 Jan 2027** | *"NY (New York): $2,115.00 Weekly"* |
+> | **R-588594** | Washington DC / Chicago | **24 Jan 2027** | $2,115.00 Weekly |
+> | **R-588587** | California | **24 Jan 2027** | — |
+> | R-584479 | Houston (Energy & Power) | **14 Dec 2026** | $2,115.00 Weekly |
+>
+> All four carry the identical band — *"Bachelor's degree with expected graduation in December 2028 or May/June 2029"* — and no standing clause; the only required qualification is *"6+ months of work experience, or equivalent demonstrated through one or a combination of the following"* (which includes *education*). **The New York seat has six more weeks than the Houston one and is on-geography. The Houston Dec 14 decision is now optional, not a trade-off.**
+
+> [!warning] He has a job. TJX hired him — and three threads in this file move because of it
+> From the mailbox, nothing inferred:
+>
+> - **Nov 28** — `tjx@myworkday.com`: *"Congratulations on your decision to join The TJX Companies, Inc. as our new **Retail Merchandise Associate - Seasonal**."*
+> - **Nov 28** — First Advantage background check invitation (cc **jessica_candelaria@tjx.com**), addressed *"Welcome, joshua"*, with *"Any delay in completing this form may impact your intended start date."*
+> - **Dec 1** — `recruiting@jobalerts.tjx.com`: *"Hello Joshua Bracero, We hope all is well! Great news, **your background check has cleared!**"* TJX User ID and password issued the same day.
+> - 🔴 **Dec 4** — Workday reminder: onboarding tasks **still outstanding**, including *"Complete Before First Day - Signature Required"* **five times**, *"To Do: Update Tax Elections"*, *"Payment Election Enrollment Event"* and *"Complete the I-9 Section 1 **before your start date**."* **No start date appears in any of the mail.**
+>
+> **1. The ICSC/CREFC membership blocker is probably NOT triggered.** ICSC's own rule is *"An individual who is employed full time is not eligible for a student membership."* A **seasonal retail merchandise associate** is part-time by design — so the constraint this file has flagged for ten weeks as fatal is most likely **not** fatal here. ⚠️ Confirm the scheduled hours before certifying anything, and note the separate floor he must still meet: *"undergraduates enrolled in at least 12 credits."*
+>
+> **2. The unemployment claim has to be updated.** Starting work ends benefit eligibility and must be reported — this is the *"start dates should be timed deliberately"* item, now live rather than hypothetical.
+>
+> **3. The name does not need to straddle anything.** ✅ Every TJX document so far correctly reads **Joshua Bracero** — the legal name — which is right. 🆕 And the Workday task list contains both a *"Legal Name Change"* and a **"Preferred Name Change"** task: **"Luke Salvatore" belongs in the preferred-name field, not the legal one.** That is exactly the split this file prescribes.
+
+> [!danger] Dates inside the next 30 days (Dec 6, 2026 – Jan 5, 2027)
 > | When | What | How firm |
 > |---|---|---|
-> | 🔴 **Dec 1, 2026 — TWO DAYS** | **Rutgers immunization documentation due.** Rutgers admissions, Nov 18: *"Enrolling students must submit all required immunization documentation through their Student Immunization Portal by December 1, 2026."* **Still no submission confirmation anywhere in the mailbox.** An immunization hold blocks Spring 2027 registration, and Spring 2027 is the gateway semester carrying the RBS gate GPA and the recruiting transcript. **Highest-consequence item in the file, and it is not a recruiting one.** | **Firm-stated (Rutgers admissions)** |
-> | 🔴 **Dec 1, 2026, 5:00 PM ET** | **Ardea Partners — 2028 NY Summer Internship.** 🆕 **Band read on the firm's own careers page and its Ashby ATS for the first time** (it stood on a tracker badge until now): *"Application Deadline: December 1st, 2026 at 5 pm ET (for summer 2028)"* · *"Eligibility: Students who are enrolled in an undergraduate program with graduation date between December 2028 and July 2029"* · *"The summer analyst internship ... is usually undertaken during students' junior year of study"* · *"Internship Date: June – August (10 weeks)"*. **Band is December 2028 – *July* 2029 — wider than most.** ⚠️ The *"non-rolling"* label this file carried for three weeks **is not on Ardea's own page** — unsupported, dropped. | **Firm-stated (own site + ATS)** |
-> | 🔴 **Dec 1, 2026, 11:55 PM ET** | **Perella Weinberg — 2028 Restructuring Advisory Summer Analyst, New York (opp 1124).** 🆕 **Band finally READ on PWP's own ATS, and it is in-band:** *"Completing an undergraduate degree between December 2028 - June 2029"* · *"Historically competitive academic standing"* · *"Application Deadline: December 1, 2026"*, page metadata *"12/1/26, 11:55 PM"* · *"we finalize our selections and interviews this winter."* **Three weeks of "band unverified" is resolved — apply.** ⚠️ Cutoff is **11:55 PM, not 5 PM**. | **Firm-stated (own ATS)** |
-> | **Dec 2, 2026, 2:00 PM ET** | **Rutgers Financial Aid Webinar.** 🆕 Reminder received Nov 27 (*"Get ready for Financial Aid Webinar for Admitted Transfer Students (12/2/26)!"*) — registration confirmed live. **The venue for the Garden State Guarantee question and the ALPFA spring-disbursement question.** | Firm-stated |
-> | **Dec 2, 2026, 2:00 PM** | ICSC *"Know Before You Go"* session for ICSC NEW YORK. | Firm-stated |
-> | **Dec 3, 2026, 2:00 PM ET** | **Rutgers "Next Steps" with deans and advisers.** 🆕 Reminder received Nov 27. Registered, ID `a8EUX0000042IRb2AM`. **Last clean venue for the calculus question before January.** | Firm-stated |
-> | 🔴 **Dec 7, 2026, 11:59 PM ET** | 🆕 **ICSC NEW YORK Standard registration tier ENDS.** Student member **$50** at Standard and On-Site alike, so there is no price penalty for going late — but see the membership finding: **there is no "Student Non-Member" rate.** A student without ICSC membership pays the flat Non-Member rate of **$2,275 Standard / $2,500 On-Site.** | **Firm-stated** |
-> | **early Dec 2026** | **SAS Personalized Transfer Evaluation arrives.** Dean Robin Diamond, Nov 10, in writing. Settles accepted credits, requirements satisfied, **assigned class standing** and the aid-year determination. | Firm-stated in writing |
-> | **Dec 8, 2026, 12:00–5:00 PM** | ICSC New York badge pickup and registration. Also Dec 9, 7:00 am–5:00 pm; Dec 10, 7:00 am–3:00 pm. | Firm-stated |
-> | **Dec 9–10, 2026** | **ICSC NEW YORK**, Javits Center, 655 West 34th Street. 🆕 ✅ **REGISTRATION IS OPEN** — see below. Free **"ICSC NEW YORK – Student Lunch"** line item ($0.00) to select during registration. | Firm-stated |
-> | **Dec 10, 2026, 2–3:30 PM ET** | Rutgers Zoom drop-in. | Firm-stated |
-> | 🔴 **Dec 14, 2026** | 🆕 **Wells Fargo — 2028 Investment Banking Summer Internship, Early Careers, Houston, req R-584479.** *"Posting End Date: 14 Dec 2026"* with *"Job posting may come down early due to volume of applicants."* Band *"December 2028 or May/June 2029"* — in-band, no standing clause. **The only hard-dated bulge-bracket 2028 IB seat open.** Energy & Power, Houston, $2,115/week. *(The record's own Workday field says Dec 15; treat Dec 14 as operative.)* | **Firm-stated (own Workday)** |
-> | **Dec 18, 2026** | **Houlihan Lokey — 2028 Summer Financial Analyst, Financial Restructuring (Class of 2029), New York, req R3678.** Band confirmed on HL's own Workday: *"Currently pursuing a Bachelor's and/or Master's Degree with a graduation date between December 2028 and June 2029."* ⚠️ **No deadline appears anywhere on the requisition** — the Dec 18 date is tracker-only and unverified on HL's own board. 🆕 Also in-band and in New York: **Capital Solutions / Private Debt Advisory, req R3688** — *"a graduation date between December 2028 and June 2029."* | Band firm-stated; date tracker-only |
-> | 🆕 **Dec 19, 2026** | 🆕 **Houlihan Lokey — 2028 Investment Banking Summer Financial Analyst (Class of 2029), NY M&A, req R3721.** **Firm-stated deadline** — Workday `endDate 2026-12-19`. Band *"an expected graduation date between December 2028 and June 2029."* ~30 further HL Class-of-2029 reqs carry the same band across cities at Dec 18–19; *"Class of 2029"* is in the requisition slugs themselves, so these are safe to trust at scale. | **Firm-stated (own Workday)** |
-> | ~~Dec 31, 2026~~ | ~~Greenhill / Mizuho 2028 M&A SA closes~~ — 🆕 **CONTRADICTED on Mizuho's own campus page. See the corrections.** | **Retracted** |
+> | 🔴 **OVERDUE — Dec 1, passed 5 days ago** | **Rutgers immunization documentation.** Confirmed on Rutgers' own pages Dec 6: *"All students enrolling for Spring 2027 are required to submit immunization documentation by December 1, 2026"* and, on the university immunization page, Undergraduate Students → Spring 2027 → **"December 1."** 🔴 **Still no submission receipt, no Health Services mail, nothing in the mailbox.** ⚠️ **One correction to this file's own framing:** Rutgers' immunization deadline page **publishes no consequence at all** — no hold, no fine, no registration block. The *"a hold blocks Spring 2027 registration"* line carried here for three weeks is **not corroborated on Rutgers' own page.** It is still the most time-sensitive item in the file and it is now late; it is just not a documented hard block. 🆕 Also on the page, useful here: late-accepting students *"must submit their vaccination records within seven days of accepting their offer of admission."* | **Firm-stated deadline; consequence NOT published** |
+> | 🔴 **PASSED — Dec 1, 5:00 PM ET** | **Ardea Partners 2028 NY Summer Internship.** Non-recoverable. **No application confirmation from Ardea appears in the mailbox.** | Closed |
+> | 🔴 **PASSED — Dec 1, 11:55 PM ET** | **Perella Weinberg 2028 Restructuring Advisory, NY (opp 1124).** Non-recoverable. **No PWP confirmation in the mailbox.** ✅ **US Advisory (opp 1123) is still open — Jan 5, 2027.** | Closed |
+> | ✅ **Dec 2 / Dec 3** | Rutgers Financial Aid and Next Steps webinars — both passed. 🆕 **The Dec 3 recording is in the mailbox** (`a.madarasz@admissions.rutgers.edu`, Dec 4), Zoom link with passcode **`@SKhu2N#`**. **If he missed it, watch the recording — the credit-evaluation and course-sequencing content is in it.** | Firm-stated |
+> | 🔴 **Dec 8, 12:00–5:00 PM · Dec 9, 7:00 am–5:00 pm · Dec 10, 7:00 am–3:00 pm** | **ICSC NEW YORK badge pickup & registration**, Javits Center. | **Firm-stated** |
+> | 🔴 **Dec 9–10, 2026 — THREE DAYS** | **ICSC NEW YORK**, Jacob K. Javits Convention Center. 🆕 **Corrected: the event is December 9–10, not Dec 8–10** (Dec 8 is badge pickup only). Free **$0 Student Lunch** line item at registration. **Needs the $50 student membership first — see the correction below.** | **Firm-stated** |
+> | 🔴 **Dec 14, 2026** | **Wells Fargo — 2028 IB Summer Internship, Houston, R-584479.** *"Posting End Date: 14 Dec 2026"*, with *"Job posting may come down early due to volume of applicants."* **Now optional** — the New York req (R-588577) runs to Jan 24. | **Firm-stated (own board)** |
+> | 🆕 **Dec 14, 2026, 5:00–6:30 PM** | 🆕 **Rutgers FINAL "Next Steps for Admitted Transfer Students" webinar.** From Annette Madarasz, Dec 4: *"you are welcome to register for our final Next Steps Webinar on Monday, December 14, 5:00 p.m. - 6:30 p.m."* Registration: `events.blackthorn.io/1UyCAW6/4a8fUXV5t3`. **The last live Rutgers advising venue of 2026 — and therefore the last venue for the calculus question before January.** | **Firm-stated (admissions email)** |
+> | 🆕 **Dec 15, 2026, 4:00–5:00 PM** | 🆕 **Rutgers Financial Aid Webinar** (second offering). *"we are hosting a Financial Aid Webinar on Tuesday, December 15, 4:00 p.m. - 5:00 p.m."* Registration: `events.blackthorn.io/1UyCAW6/4a8fUXV6M5`. **The Garden State Guarantee and ALPFA spring-disbursement questions belong here.** | **Firm-stated (admissions email)** |
+> | **Dec 18, 2026** | **Houlihan Lokey New York, Class of 2029** — Financial Restructuring **R3678** · Capital Solutions / Private Debt **R3688** · 🆕 **Equity Private Placements** (Symplicity #335541 via Harvard's relay, *"Expires on December 18, 2026"*, *"Recruitment began on November 2, 2026"*, New York, NY) · 🆕 a **General Partner Advisory** 2028 req also indexes. All carry *"a graduation date between December 2028 and June 2029."* | Bands firm-stated; Dec 18 relay/tracker-stated |
+> | **Dec 19, 2026** | **Houlihan Lokey — NY M&A, R3721.** **Firm-stated** (`endDate 2026-12-19`). | **Firm-stated** |
+> | ⚠️ **~Dec 21, 2026** | **CBRE Investment Management's own "fall of 2026" window runs out.** Week 11, text verbatim unchanged: *"Our summer 2027 internship program posting will open in the fall of 2026."* | Firm-stated, undated |
+> | **Jan 1, 2027** | **RBC — 2028 Real Estate Capital Partners Summer Analyst, Dallas, R-0000191700.** Still the only genuine CRE Summer 2028 desk seat with a deadline. | Firm-stated |
+> | **Jan 3, 2027** | BMO Capital Markets. | Tracker-stated |
+> | **Jan 5, 2027** | **Perella Weinberg — 2028 US Advisory Summer Analyst (NY/CHI/FL/LA/SF), opp 1123.** Band confirmed in-band on PWP's own ATS. **The PWP login already exists from the Restructuring attempt.** | Firm-stated |
 >
-> **Just outside the window:** 🆕 **RBC Real Estate Capital Partners — Jan 1, 2027** (the only genuine CRE Summer 2028 desk seat with a deadline) · **BMO Jan 3** · **Perella Weinberg US Advisory Jan 5, 2027** (band confirmed in-band on PWP's own ATS, *"11:55 PM"*) · **Lazard Jan 15, 2027** (rolling — apply early) · 🆕 **Alpine Investors 2028 opens January 2027** · **Capstone Jan 31, 2027** · **FTI IMPACT Jan 27** · **Rutgers final transcripts + housing application Jan 7** · **Rutgers Spring 2027 classes begin Jan 19**.
+> **Just outside:** Rutgers final transcripts + housing application **Jan 7** · **Lazard Jan 15** (rolling — apply early) · **Rutgers Spring 2027 classes begin Jan 19** · **Wells Fargo NY/Chicago-DC/California Jan 24** · FTI IMPACT **Jan 27** · Capstone **Jan 31** · **Citi NY Feb 1** · **Alpine Investors opens January 2027** · Rutgers move-in and New Student Orientation **mid-January 2027** (*"Move-in for all spring 2027 admitted students will begin in mid-January"*).
 >
-> **Passed since Nov 22, and one eligible seat WAS lost:** 🔴 **Jefferies closed** (no date published, closed without notice — the costliest miss in this file to date) · Rutgers Nov 24 Zoom drop-in (**no record of attendance; calculus question still open, 32 days**) · Bain First Forward / BEL / CREW Nov 30 (standing-gated, nothing lost) · Bank of America's printed Nov 12 apply-by (lapsed before this file knew the posting existed).
+> **Passed since Nov 29, and three items went unused:** 🔴 **Ardea Dec 1** · 🔴 **PWP Restructuring Dec 1** · 🔴 **the Dec 1 immunization deadline**. No mailbox evidence exists for any of the three. The Dec 2 and Dec 3 Rutgers webinars also passed; the Dec 3 recording is recoverable.
 
 > [!warning] The no-deadline group is now the largest and most dangerous category
 > **Jefferies (confirmed on its own ATS), Rothschild, Ducera, LionTree, FT Partners, PJT, Cushman r334417, Marcus & Millichap and SEO Career publish no deadline at all.** They close without notice. Raine was in this group until today, when its own posting turned out to carry a **four-day** deadline — which is exactly how this category hurts. **Treat "no stated deadline" as "closes this week, unannounced," and check the firm's own page, not a tracker's status column.**
@@ -149,6 +190,19 @@ Ordered by urgency. Every entry's eligibility sentence has been read; the quoted
 | 17 | **Apollo — 2027 Sophomore Summer Analyst** (NY / Austin / El Segundo) | PE | None stated | *"Pursuing a Bachelor's degree (**Class of 2029**)"* — his class exactly. But the title says "Sophomore" and the placement line says "rising juniors"; real estate not among listed teams. | 🟡 Ambiguous — behind the rest |
 | 18 | **Regional RIAs & private banks (NJ/NY)** | Wealth management | Rolling | — | 🟡 Life & health producer licence is a real credential here |
 
+### New and verified this week — Dec 6
+
+Every band below was read on the employer's own system unless the row says otherwise.
+
+| Firm / Role | Field | Deadline | Eligibility as written | Verdict |
+|---|---|---|---|---|
+| 🆕 **Wells Fargo — 2028 Investment Banking Summer Internship, Early Careers**, req **R-588577** | IB | **24 Jan 2027** — firm-stated | *"Bachelor's degree with expected graduation in December 2028 or May/June 2029."* Required: *"6+ months of work experience, or equivalent demonstrated through one or a combination of the following"* (includes education). **No standing clause.** | 🟢 **★ NEW YORK bulge-bracket seat with a seven-week runway.** *"NY (New York): $2,115.00 Weekly."* Primary locations New York and Charlotte |
+| 🆕 **Citi — Banking · Investment Banking, Summer Analyst, New York – US 2028**, req **261013038** | IB | **Feb 01, 2027** (*"Anticipated Posting Close Date"*) · posted *"Dec. 01, 2026"* | *"You are graduating between December 2028 and June 2029 and have a preferred GPA of 3.5 or above."* **No standing clause.** | 🟢 **Second NY bulge-bracket seat. Preferred 3.5 against ~3.52 — he clears it.** *"Annual Salary = $110,000"* |
+| 🆕 **Wells Fargo — 2028 IB Summer Internship (Chicago/DC)**, req **R-588594** · **(California)**, req **R-588587** | IB | **24 Jan 2027** both | Same band verbatim. Only standing-adjacent text is *"Strong academic achievement"* under desired qualifications. | 🟢 Eligible; off-geography — listed for completeness |
+| 🆕 **Houlihan Lokey — 2028 Summer Financial Analyst (Class of 2029), Equity Private Placements, New York** | IB / private capital | **Dec 18, 2026** (*"Expires on December 18, 2026"*, Harvard relay; Symplicity #335541) | *"Currently pursuing a bachelor's and/or master's degree with a graduation date between December 2028 and June 2029."* | 🟢 Eligible — **a fourth HL New York req this file did not have.** A **General Partner Advisory** 2028 req also indexes |
+| 🆕 **J.P. Morgan — 2028 Global Investment Banking Summer Analyst Program, Los Angeles**, job **210812896** | IB | Unread (Oracle page renders metadata only) | **Unread.** The requisition's existence is confirmed on JPM's own Oracle careers host. | ⚠️ **Existence confirms a 2028 JPM IB cycle; LA only. See corrections — last week's "no JPM 2028 IB posting exists" was wrong.** No New York 2028 JPM IB req surfaced |
+| 🆕 **Marcus & Millichap — Entry-Level / Multifamily / Office / Industrial Commercial Real Estate Agent, Saddle Brook NJ** (Lever board) | CRE brokerage | Rolling | Full-time commission brokerage roles, not internships — **but they are the direct use of the active NJ salesperson licence, in Bergen County.** | 🟡 **Income-thread item, not a recruiting one.** ⚠️ A full-time CRE agent role WOULD trigger the ICSC/CREFC *"not employed full time"* bar that the TJX seasonal job does not |
+
 ### New and verified this week — Nov 29
 
 Every band below was read on the employer's own system unless the row says otherwise.
@@ -167,36 +221,73 @@ Every band below was read on the employer's own system unless the row says other
 | 🆕 **Corient — Wealth Management Intern (Summer 2027), New York City**, JR6165 | **Wealth management** | Rolling (posted Aug 27, 2026) · June–Aug 2027 | *"Currently pursuing a bachelor's degree and ideally will be a rising junior or senior come summer 2027."* **"Ideally" is soft, not a bar.** | 🟡 Only in-metro wealth-management seat open to his band. ⚠️ A Summer 2027 start lands immediately after the Spring 2027 gateway semester |
 | 🆕 **Alpine Investors — Summer 2028 Investing Internship, San Francisco** | Private equity | **Opens January 2027** (interest form only now) | *"Formal applications for the 2028 Summer Internship will open in January 2027 for students graduating Spring 2029 or Winter 2028."* · *"The program is designed for juniors heading into their senior year."* | 🟢 **The only firm anywhere that has published a forward open date for the 2028 cycle.** Diarise mid-January |
 
-### Application queue, in order — rebuilt Nov 29
+### Application queue, in order — rebuilt Dec 6
 
-- [ ] 🔴 **Rutgers immunization record — Dec 1, TWO DAYS.** Not an application, but it gates Spring 2027 registration, which gates everything below it.
-- [ ] 🔴 **Ardea Partners — 2028 NY Summer Internship, by Dec 1, 5:00 PM ET.** Band confirmed on the firm's own site.
-- [ ] 🔴 **Perella Weinberg — Restructuring Advisory NY (opp 1124), by Dec 1, 11:55 PM ET.** Band now confirmed in-band. Same login handles **US Advisory (opp 1123), Jan 5, 2027** — do both in one sitting.
-- [ ] 🔴 **Barclays — Banking Analyst 2028, New York: Coverage/M&A (JR-0000137802) and Capital Markets (JR-0000137800).** No deadline published, which after Jefferies means *apply now*. The highest-value single item on this list.
-- [ ] 🟢 **Ardian — Secondaries & Primaries Intern, Summer 2028 NYC (JR1002267).** Exact band match, undated, free to send.
-- [ ] 🟢 **Marcus & Millichap — Saddle Brook NJ (R-101062)**, and NYC (R-101063). In-metro, paid, eligibility already satisfied. Ask which summer when applying.
-- [ ] 🟢 **Rothschild & Co — NY generalist.** Rolling, no deadline, band *"no later than May 2029."* **Oldest remaining undated item now that Jefferies is gone — do not repeat the mistake.**
-- [ ] 🟢 **Ducera Partners — NY.** No deadline; budget time for the Suited profile.
-- [ ] 🟢 **LionTree — NY.** No deadline. *"rising seniors"*, relative standing.
-- [ ] 🟢 **Wells Fargo — Houston R-584479, by Dec 14.** Decide whether off-geography is worth a slot; it is the only dated bulge-bracket seat.
-- [ ] 🟢 **Houlihan Lokey — NY M&A R3721 by Dec 19 (firm-stated)**, Financial Restructuring R3678 and Capital Solutions R3688 by ~Dec 18. All three band-confirmed.
-- [ ] 🟢 **Lazard — NY Corporate Finance Advisory.** Rolling; Jan 15 is the outer bound, not the real deadline.
-- [ ] 🟢 **RBC Real Estate Capital Partners — Dallas, by Jan 1, 2027.** The only true CRE desk seat in the cycle.
+**The three New York bulge-bracket seats are the top of this list and they belong in one sitting.**
+
+- [ ] 🔴 **Rutgers immunization record — OVERDUE since Dec 1.** Not an application. Submit through the Student Immunization Portal today and email `rutransfer@admissions.rutgers.edu` to confirm receipt.
+- [ ] 🔴 **Barclays — Banking Analyst 2028, New York: Coverage/M&A (JR-0000137802) and Capital Markets (JR-0000137800).** Still undated, confirmed live Dec 5. **Highest-value single item on the list and the only one that can vanish without warning.**
+- [ ] 🔴 **Wells Fargo — 2028 IB Summer Internship, NEW YORK (R-588577), by Jan 24, 2027.** On-geography, band exact, no standing clause, $2,115/week.
+- [ ] 🔴 **Citi — Banking · IB Summer Analyst, New York 2028 (req 261013038), by Feb 1, 2027.** Band exact; preferred GPA 3.5 and he is at ~3.52.
+- [ ] 🟢 **ICSC NEW YORK — pay the $50 student membership, then register. Conference is Dec 9–10.**
+- [ ] 🟢 **Houlihan Lokey New York — R3721 by Dec 19 (firm-stated)**; R3678, R3688 and **Equity Private Placements (#335541)** by Dec 18. Four reqs, one Workday login.
+- [ ] 🟢 **Perella Weinberg — US Advisory (opp 1123), by Jan 5, 2027.** The login already exists.
+- [ ] 🟢 **Ardian — Secondaries & Primaries Intern, Summer 2028 NYC (JR1002267).** Exact band match, undated, free to send. **Oldest undated item still unsent.**
+- [ ] 🟢 **Rothschild & Co — NY generalist.** Rolling, undated, band *"no later than May 2029."*
+- [ ] 🟢 **Ducera Partners — NY.** Undated; budget time for the Suited profile.
+- [ ] 🟢 **LionTree — NY.** Undated. *"rising seniors"*, relative standing.
+- [ ] 🟢 **RBC Real Estate Capital Partners — Dallas, by Jan 1, 2027.** Still the only true CRE desk seat in the cycle.
+- [ ] 🟢 **Lazard — NY Corporate Finance Advisory.** Rolling; Jan 15 is the outer bound.
+- [ ] 🟡 **Wells Fargo — Houston R-584479 by Dec 14.** Now optional, not a trade-off.
 - [ ] 🟡 **Coinbase — Credit Risk Intern, NY.** Rolling. Mind the 3-applications-per-6-months cap.
 - [ ] 🟡 **Bain Capital — 2028 Real Estate Summer Analyst, Boston.** Rolling, band unstated.
-- [ ] 🆕 **FT Partners — Summer Analyst NY, no deadline** (fintech lane, band unread)
-- [ ] **Cushman & Wakefield r334417 — Summer Intern Program 2027.** No deadline. ⛔ Site 403 for a second week.
+- [ ] 🟡 **Marcus & Millichap — R-101062 Saddle Brook / R-101063 NYC.** ⚠️ **Neither req could be re-confirmed live this week** — see Could not verify.
+- [ ] 🟡 **FT Partners — Summer Analyst NY**, undated, band unread
+- [ ] **Cushman & Wakefield r334417**, undated. ⛔ Site blocked for a third week.
 - [ ] **Related — Finance (Data Centers), NYC**
 - [ ] 🟡 **Corient — Wealth Management Intern Summer 2027, NYC (JR6165)**
-- [ ] 🆕 Citadel Equities CAP, NY — band still unread, read it first
-- [ ] **Bank of America — Houston Job ID 15270.** Printed apply-by lapsed Nov 12; cheap to test, expect nothing.
-- [ ] ~~Jefferies~~ ❌ **CLOSED Nov 29. Removed.**
-- [x] ✅ **SEO Career — SUBMITTED Nov 22, 6:25 PM ET.** `seo.career@seo-usa.org`: *"Thank you for your interest in SEO Career. We are reviewing your submission, please allow 6-8 weeks for a response."* **Six weeks on this queue, now done.**
+- [ ] 🟡 Citadel Equities CAP, NY — band still unread, read it first
+- [ ] 🟢 **Alpine Investors — opens January 2027.** Diarise mid-January.
+- [ ] ~~Ardea Partners~~ ❌ **Deadline passed Dec 1 unused.**
+- [ ] ~~Perella Weinberg Restructuring (opp 1124)~~ ❌ **Deadline passed Dec 1 unused.**
+- [ ] ~~Jefferies~~ ❌ CLOSED Nov 29.
+- [x] ✅ **Evercore — SUBMITTED Nov 15** (app 816347) · ✅ **Raine Group — SUBMITTED Nov 19** · ✅ **SEO Career — SUBMITTED Nov 22** · ✅ **HNIP Summer 2027 — SUBMITTED Nov 5**
 
 > [!success] SEO Career is in — and it is the first item to leave this queue by being completed rather than by closing
 > Confirmation in the mailbox, **Nov 22**: *"Thank you for your interest in SEO Career. We are reviewing your submission, please allow 6-8 weeks for a response. In the meantime, be sure to set SEO (@seo-usa.org) as a safe-sender."* Response window therefore runs to **early-to-mid January 2027**. The ALPFA MSU GroupMe warning about one application per email address is now spent — if a second attempt is ever needed it must come from a different address.
 
 ---
+
+## Corrections made Dec 6
+
+> [!danger] 1. "Wells Fargo is the only hard-dated bulge-bracket seat, and it is off-geography" — wrong on both halves
+> Four 2028 IB Summer Internship reqs exist on Wells Fargo's own board. **R-588577 is New York and Charlotte, closing 24 Jan 2027.** R-588594 (Chicago/DC) and R-588587 (California) close the same day. Only R-584479 is Houston at Dec 14. Last week framed Houston as a geography sacrifice to be weighed against a slot; **there was never a sacrifice to weigh.** Same failure mode as the six weeks of "not yet posted": one requisition was read and generalised to the firm.
+
+> [!danger] 2. "All 55 Citi summer reqs are 2027" has expired — Citi posted New York 2028 on Dec 1
+> Req **261013038**, *"Banking - Investment Banking, Summer Analyst, New York - US 2028"*, **posted Dec. 01, 2026**, anticipated close **Feb 01, 2027**, band *"You are graduating between December 2028 and June 2029"*, *"Annual Salary = $110,000."* Two further NY 2028 Citi reqs index alongside it: **Capital Markets LatAm** and **Investment Banking LatAm**. The Nov 29 statement was true when written and is false now — **which is the argument for re-reading the bulge brackets on their own systems every week rather than every month.**
+
+> [!warning] 3. "No JPM 2028 IB posting exists" — the enumeration was right about New York and wrong about the cycle
+> Last week all 6,751 requisitions on JPM's board were counted and the conclusion was that no 2028 IB posting existed anywhere. **A 2028 Global Investment Banking Summer Analyst Program requisition does exist on JPM's own Oracle careers host: job 210812896, Los Angeles.** No New York 2028 JPM IB req has surfaced, so the New York half of the finding stands. One independent timeline dates JPM's 2028 opening to **Nov 4, 2026** — before last week's sweep. **A title-keyword count is not an inventory.**
+
+> [!danger] 4. The ICSC "Dec 7 cliff" is not a cliff for him — it was never his tier
+> Re-read on ICSC's own event page Dec 6. The rate card has four rows, and the student row does not move:
+>
+> | Tier | Member | Non-Member | Retailer Member | **Student Member** |
+> |---|---|---|---|---|
+> | Advance (*"ends September 10, 2026"*) | $875 | $2,175 | $0 | **$50** |
+> | Standard | $1,100 | $2,275 | $0 | **$50** |
+> | **On-Site** | $1,600 | $2,500 | N/A | **$50** |
+>
+> **Student Member is $50 at Advance, Standard and On-Site alike.** Both halves of last week's framing are individually true — the Dec 7 Standard cutoff was captured verbatim on Nov 29, and there genuinely is no student non-member rate — but joined into *"Dec 7 or the ticket is $2,275"* they produce a deadline he does not actually face. **$2,275 is the non-member price at any tier, including before Dec 7; $50 is the member price at any tier, including on-site at the door.** The decision was never timing. It is the membership, and it still is. ⚠️ Secondary correction: **the event is December 9–10**, not Dec 8–10 — December 8 is badge pickup only (12:00–5:00 pm). **The only hard deadline here is the conference itself.**
+
+> [!warning] 5. "Check the ICSC partner list before paying" was not an actionable instruction — there is no list
+> ICSC's University Partnerships Program page **names no universities.** It confirms partner schools *"receive an unlimited number of memberships"*, but publishes no roster and no student-side claim process, and neither Montclair State nor Rutgers appears anywhere on it. **The one-minute check recommended last week cannot be performed from the public site.** Either ask ICSC directly (`jdulin@icsc.com`, +1 646 728 3504) or pay the $50 — with the conference three days out, **pay the $50.**
+
+> [!warning] 6. ICSC's two pages contradict each other on documentation — send the one that satisfies both
+> This file carries, verbatim from ICSC's student-membership requirements, *"**An acceptance letter is not sufficient**"* and *"there are no exceptions."* ICSC's **member-types and pricing** page, read today, says the opposite: applicants submit the form plus *"either a course list or transcript for the current or upcoming semester, **or an admissions letter confirming full-time enrollment**."* **Two ICSC pages, two rules.** Unresolvable from outside, and not worth resolving: **the Montclair Fall 2026 course list satisfies both readings**, evidences the *"at least 12 credits"* floor an admission letter cannot, and exists today. Note *"Transcripts in .txt format is NOT acceptable."*
+
+> [!warning] 7. The immunization consequence this file has asserted for three weeks is not published anywhere
+> Rutgers' student-immunization deadlines page lists *"Undergraduate Students — Spring 2027: December 1"* and says only that records *"will be reviewed and verified after they are received."* **It states no hold, no fine and no registration block.** The *"an immunization hold blocks Spring 2027 registration"* line is this file's own inference, repeated until it read as a quotation. The deadline is real and five days past; **the stated consequence was not.**
 
 ## Corrections made Nov 29
 
@@ -314,6 +405,8 @@ Verified not eligible, not posted, or no longer live. Logged so the weekly scan 
 
 | Firm / Role | Why it's out |
 |---|---|
+| 🔴 **Ardea Partners — 2028 NY Summer Internship** | ❌ **Deadline passed Dec 1, 2026, 5:00 PM ET, unused.** Band was firm-confirmed in-band (*"graduation date between December 2028 and July 2029"*) and the item sat at the top of the queue in red for three weeks. **No Ardea confirmation exists in the mailbox.** Non-rolling and non-recoverable. |
+| 🔴 **Perella Weinberg — 2028 Restructuring Advisory Summer Analyst, New York (opp 1124)** | ❌ **Deadline passed Dec 1, 2026, 11:55 PM ET, unused.** Band was firm-confirmed in-band on PWP's own ATS (*"Completing an undergraduate degree between December 2028 - June 2029"*) the week before it closed. ✅ **US Advisory (opp 1123) is still open to Jan 5, 2027 on the same login — that is the recovery path.** |
 | 🔴 **Jefferies — 2028 IB Summer Analyst, New York (all groups)** | ❌ **CLOSED, verified Nov 29 on Jefferies' own ATS (req 2032): *"This opportunity is closed to applications."*** He was eligible throughout — *"You MUST be graduating from December 2028 to June 2029"* — and never applied. No deadline was ever published; it shut on volume. **And the recommended 2028 Real Estate, Gaming & Lodging New York req does not exist** — live 2028 NY groups are LP Advisory (2056), Municipals (2028), Israel Coverage (2030), Private Fund Advisory (2050); the only REGL req is the **2027** Summer Associate (1905). **The most expensive entry on this table. Do not re-check; learn from it.** |
 | **Houlihan Lokey — 2028 Summer Financial Analyst, Real Estate, Lodging & Leisure, New York** | ❌ **The requisition does not exist for this cycle.** Verified Nov 29 against HL's own Workday board: ~30 Class-of-2029 reqs, none in real estate, lodging or leisure. The group recruits (2026 and 2027 versions are readable) but has not posted for 2028, and HL has renamed its 2028 coverage reqs, so it would not carry this title if it did. Last week's *"best lane fit on the board with a real date"* was wrong. **R3678, R3688 and R3721 are the live New York reqs — apply to those.** |
 | **Greenhill / Mizuho — 2028 M&A Summer Analyst, New York** | ❌ **Deadline and GPA floor both retracted Nov 29.** Mizuho's own campus page: *"Applications are typically accepted between September and October"*, *"offers will be sent out in late December"*, and on GPA *"We do look for a strong academic background; however, we will consider applications with mitigating circumstances"* — **no minimum published.** No 2028 NY M&A req on Mizuho's Workday board. The Dec 31 close and the 3.5 floor were both third-party. Route is *"your university career office"* → Handshake. **Nothing to apply to and no date to track.** |
@@ -350,6 +443,23 @@ Verified not eligible, not posted, or no longer live. Logged so the weekly scan 
 ---
 
 ## Newsletter feeds — what's worth mining
+
+> [!danger] The feed, Nov 29 – Dec 6 — zero real postings, and the label is now five weeks dead
+> **`label:Recruiting/Newsletters` returns nothing at all for the week.** Fifth consecutive week. The label has stopped being applied and the scan step that depends on it is now decorative — **every finding in this week's scan came from Gmail's general mail and from firms' own systems, not from the newsletter pipeline.**
+>
+> What actually arrived, by tier:
+>
+> | Source | Tier | This week | Verdict |
+> |---|---|---|---|
+> | **Glassdoor alerts** | 1 | Nov 29 – Dec 5: *"Senior Finance Analyst (US)-Franchise Credit Cards at TD"*, *"Senior Financial Analyst at Holman"* (New Brunswick) · *"Assistant Manager (04972) - 28 W Blackwell St at Domino's"*, *"Assistant Manager I at Luxottica"* (Cedar Knolls) · Old Navy | 🔴 **The retune has drifted back.** Two senior full-time finance roles he cannot hold and a run of retail-management alerts. **Zero internships, zero Class-of-2029 bands.** |
+> | **SCALIS EarlyCareers** | 1 | **Nothing.** No `scalis.ai` mail in the account at all. | ⏳ **Still not routed to Gmail — pending the `lukesdesk@outlook.com` redirect.** Eight weeks. The single highest-volume Tier-1 source remains unconnected. |
+> | **Career Brew** | 2 | Three issues: Nov 30 (*"51 Hottest Early to Mid Career Jobs"*), Dec 1 (*"87 Hottest"*), Dec 2 (*"57 Hottest"*) | Strategy/comp only, as classified. No Class-of-2029 bands. |
+> | **extern.com** | 2 | *"Aiden just started an internship at London & Partners!"* (Dec 4) | Social proof, not a posting. ⚠️ And the standing instruction holds: **do not trust extern.com on consulting timelines.** |
+> | **Backstage** | 3 | Nov 30, Dec 4, Dec 5 — *"204 New Roles Available"*, *"78 New Roles"* | Ignore, as classified. Still arriving. |
+> | **Wall Street Oasis** | 2 | *"27 Financial Modeling Templates (Swipe File Here)"* | Prep only. |
+> | **ALPFA NJ** | — | Six *"Casino Royale"* event blasts, Nov 20 – Dec 3, plus *La Cuenta* issue 110 | Chapter social event. No scholarship or recruiting content. |
+>
+> 🆕 **One new source surfaced incidentally and is worth adding: `jobs.alpfa.org`.** ALPFA runs its own job board, and it indexed J.P. Morgan 2027 Commercial & Investment Bank requisitions this week. Wrong cycle for him, but it is a real board tied to an organisation he is already a scholarship recipient of — **worth one pass next week for Class-of-2029 bands.**
 
 > [!info] The feed, Nov 23–29 — one real signal, from the tier this file says to ignore
 > **Jason's beehiiv (Nov 24): *"JP Morgan is recruiting for 20+ finance interns!"*** Tier 3, no application links, routes to a Calendly — and **it was still the only feed item this week that pointed at anything real.** Checked against JPM's own board it is wrong on the headline (no 2028 IB posting, three postings not twenty, Summer 2027 not 2028) but right that JPM is recruiting his band right now. **See correction 5. The rule stands — never apply from this feed — but the firm names in it are worth one check.**
@@ -554,6 +664,21 @@ Band: graduating **Dec 2028 – June 2029**.
 > Honors College closed (Oct 14). **Beta Gamma Sigma** is RBS's honor society. Scarlet SMF is honors-gated and out; the standard LIBOR → SMF path is unaffected.
 
 ---
+
+## Could not verify — Dec 6
+
+> [!warning] Four of this week's open questions could not be answered, and two of them are now long-running
+> - 🔴 **Whether the immunization record was ever submitted.** Five days past the deadline. No portal receipt, no Health Services mail, no One Stop reply. **The only item in this file where the cost of being wrong is the whole Spring 2027 semester.**
+> - 🔴 **Whether Ardea and PWP Restructuring were applied to before Dec 1.** No confirmation from either firm in the mailbox. Recorded as unused because the absence of a confirmation is all the evidence available — **if he did apply, correct this file.**
+> - 🔴 **The TJX start date.** Not stated in any of the eight TJX/First Advantage mails. It is the trigger for the unemployment-claim update and the input to the ICSC full-time question, and **five "Complete Before First Day - Signature Required" tasks were still open on Dec 4** — so the date may be close.
+> - 🔴 **ALPFA portability — 12 days, no reply.** He answered Maria Fernandez on **Nov 24** with the admission confirmation, NetID mail and portal screenshot. **Nothing back.** The September disbursement already landed at Montclair; the spring half is the open question. **Follow up after Dec 15** (the Rutgers financial-aid webinar may answer the institutional half first).
+> - ⚠️ **Marcus & Millichap R-101062 (Saddle Brook) and R-101063 (NYC) could not be re-confirmed live.** Neither req ID indexes this week; what does index on M&M's Lever board is a set of **full-time entry-level CRE agent roles in Saddle Brook**. **Both intern reqs were undated — treat as possibly closed and check the Workday board directly before counting on them.**
+> - ⛔ **Project Destined — week 11, and no Spring 2027 cohort exists.** The newest cohort findable anywhere is **Spring 2026** (Handshake 10536206, *"Spring 2026 Commercial Real Estate Virtual Internship Program"*, *"a live, 7-week program"*) plus a Fall 2026 REPE programme on a university board. The mid-December watch window has arrived and **there is nothing in it yet.**
+> - ⛔ **CBRE Investment Management — week 11, verbatim unchanged:** *"Our summer 2027 internship program posting will open in the fall of 2026."* Fall ends ~Dec 21. Also still on the page: *"We accept applications from students from all universities!"*
+> - ⛔ **CBRE, Cushman & Wakefield, Newmark, Related — hard-blocked at the site** for a third week. Not permission-gated; bot challenge / 403 / JS-only. **Four of the five biggest CRE employers remain unreadable from here. This needs a LinkedIn alert or a manual look — more scripted checks will not fix it.**
+> - ⛔ **Goldman Sachs, Morgan Stanley, Deutsche Bank and UBS — no 2028 US requisition found.** One independent timeline projects **Deutsche Bank early December 2026** and **Goldman, Morgan Stanley and UBS early January 2027**; a second lists Deutsche Bank and Citi under December. **Citi's December projection has already come true, which raises the value of re-checking Deutsche Bank weekly from here.** Projections, not firm statements — nothing to apply to yet.
+> - ⛔ **McKinsey — seventh week unreachable.** The March 2027 date has still never been read on a McKinsey page. **Bain & Co publishes no cycle date at all, and no MBB firm appears on the Class-of-2029 timelines consulted this week.**
+> - **HACU rate — 30 days no reply.** 🔴 **HNIP Summer 2027 status flip — 30 days overdue** (the *"3-4 business days"* promise was made Nov 6). **ICSC ARGUS Winter 2028 dates — unpublished.** **ICSC and CREFC memberships — tenth week unbought.**
 
 ## Could not verify — Nov 29
 

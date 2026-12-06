@@ -3,7 +3,7 @@ title: Pipeline Programs — Class of 2029
 type: program-entry
 status: active
 created: 2026-09-27
-updated: 2026-11-29
+updated: 2026-12-06
 tags: [recruiting, pipeline, programs, workshops, networking, class-of-2029]
 related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-2029]]", "[[Rutgers-Transfer-Plan]]", "[[Scholarships]]"]
 ---
@@ -12,6 +12,29 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 
 > [!abstract] What this file is
 > **Program entry + workshops + networking only.** Actual internship applications live in [[Internship-Application-Tracker]]. Consulting-lane pipeline programs live in [[Consulting-Pipeline-Class-of-2029]]. Different calendars, different eligibility logic.
+
+> [!danger] ICSC NEW YORK IS IN THREE DAYS — and the only thing still standing between him and a $50 badge is the membership
+> **Dec 9–10, 2026**, Jacob K. Javits Convention Center, 655 West 34th Street. 🆕 **Corrected: the event is December 9–10, not Dec 8–10.** December 8 is badge pickup only, **12:00–5:00 pm**; then Dec 9, 7:00 am–5:00 pm, and Dec 10, 7:00 am–3:00 pm.
+>
+> 🆕 **And the "Dec 7 Standard tier" clock was never his clock.** Re-read on ICSC's own page today: **Student Member is $50 at Advance, Standard *and* On-Site.** The student row does not move across tiers. The $2,275 figure is the **Non-Member** price at *every* tier, Dec 7 or not. So the two true facts this file held — a Dec 7 Standard cutoff, and no student non-member rate — were joined into a deadline that does not exist. **He can register at the door for $50 if he is a member, and cannot register for $50 at any time if he is not.** The membership was always the whole decision; now the conference date is the only deadline left.
+>
+> 🔴 **TENTH week unbought.** Nothing from ICSC or CREFC in Gmail. Three days out, this is the last week it can be bought in time to matter.
+
+> [!success] The leasing-job membership blocker has not fired — he took a SEASONAL retail job, not a full-time one
+> ICSC's bar, verbatim and unchanged: *"An individual who is employed full time is not eligible for a student membership."* For ten weeks this file has treated that as fatal, because the income plan was a **full-time leasing agent** role.
+>
+> 🆕 **What he actually took is TJX "Retail Merchandise Associate - Seasonal"** (`tjx@myworkday.com`, Nov 28: *"Congratulations on your decision to join The TJX Companies, Inc. as our new Retail Merchandise Associate - Seasonal"*; background check cleared Dec 1). **Seasonal retail is part-time by design — so the ICSC and CREFC student memberships are, on the face of it, still open to him.**
+>
+> ⚠️ **Two things to confirm before certifying anything on the application.** First, the actual scheduled hours — *"seasonal"* is not a legal definition of part-time. Second, the credit floor is untouched and still has no margin: *"undergraduates enrolled in at least 12 credits"* against a Fall 2026 load of **exactly 12**.
+>
+> 🔴 **The original blocker is deferred, not removed.** Marcus & Millichap's Saddle Brook office is currently advertising **full-time entry-level commercial real estate agent roles** on its Lever board — the direct use of his active NJ salesperson licence, in Bergen County, and exactly the kind of role that **permanently** ends student-membership eligibility. **Buy both memberships before any full-time offer is signed. Memberships run to graduation once held.**
+
+> [!warning] "Check ICSC's partner list first — it might be free" cannot be done from the public site
+> ICSC's University Partnerships Program page, read today, **names no universities at all.** It confirms partner institutions *"receive an unlimited number of memberships"*, but publishes no roster, no student-side claim process and no contact address, and **neither Montclair State nor Rutgers appears anywhere on it.** The one-minute pre-check recommended last week is not performable.
+>
+> **With the conference three days away, stop looking for the free route and pay the $50.** If it later turns out Rutgers is a partner, the membership can be reconciled then — the conference cannot.
+>
+> 🆕 **And ICSC contradicts itself on documentation.** The student-requirements page carried in this file says *"An acceptance letter is not sufficient"* with *"there are no exceptions."* The member-types page says applicants may submit *"either a course list or transcript for the current or upcoming semester, **or an admissions letter confirming full-time enrollment**."* **Two ICSC pages, two rules — so send the document that satisfies both: the Montclair Fall 2026 course list.** It also evidences the 12-credit floor, which an admission letter does not. *"Transcripts in .txt format is NOT acceptable."* Form: `https://form.123formbuilder.com/6453733/student-membership-application`
 
 > [!success] ICSC NEW YORK REGISTRATION IS OPEN — after six weeks of "Opening Soon". And the clock on it is now 8 days, not 10.
 > Verified on ICSC's own event page today: **the "Opening Soon" text is gone entirely**, and two live **Register** buttons point at `icsc.com/event-registration/2026NY`, which resolves and loads a real payment processor. The membership is what gates the price, and that is the part that is still unbought.
@@ -187,6 +210,27 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 
 ---
 
+> [!danger] Rutgers, Dec 6 — the Dec 1 immunization deadline passed with no evidence it was met
+> Confirmed on Rutgers' own pages today: *"All students enrolling for Spring 2027 are required to submit immunization documentation by December 1, 2026"*, and on the university immunization page, **Undergraduate Students → Spring 2027 → "December 1."** 🔴 **Nothing in the mailbox shows it was submitted.** Third consecutive week flagged, now five days late.
+>
+> ⚠️ **One correction to this file's own wording.** Rutgers' immunization deadlines page states the dates and says only that records *"will be reviewed and verified after they are received."* **It publishes no consequence — no hold, no fine, no registration block.** The *"a hold blocks Spring 2027 registration"* line this file has repeated is an inference, not a quotation. The deadline is real and late; the threat attached to it was ours.
+>
+> 🆕 Useful on the same page for a late submission: students accepting admission near or after the deadline *"must submit their vaccination records within seven days of accepting their offer of admission"* — i.e. ICSC-style grace language exists, so **submitting now is worth doing rather than waiting for January.**
+
+> [!success] Two NEW Rutgers advising venues in December — and they are the last of the year
+> From Annette Madarasz, Assistant Director, Recruitment & Outreach, **Dec 4**:
+>
+> | When | What | Register |
+> |---|---|---|
+> | 🆕 **Mon Dec 14, 5:00–6:30 PM** | *"our **final** Next Steps Webinar"* for admitted transfer students, with deans and advisers | `events.blackthorn.io/1UyCAW6/4a8fUXV5t3` |
+> | 🆕 **Tue Dec 15, 4:00–5:00 PM** | Financial Aid Webinar (second offering) | `events.blackthorn.io/1UyCAW6/4a8fUXV6M5` |
+>
+> 🔴 **Dec 14 is the last live Rutgers advising venue of 2026, which makes it the last venue for the calculus question before January.** Nov 18, Nov 24, Dec 3 and Dec 10 have all now come and gone against this item. **Four missed venues is a pattern, not bad luck — and a webinar Q&A is a weaker channel than Christine Yannuzzi's direct Bookings link, which is still the better route.**
+>
+> ✅ **The Dec 3 session is recoverable:** recording link in the mailbox with passcode **`@SKhu2N#`**. **Dec 15 is where the Garden State Guarantee bracket and the ALPFA spring-disbursement question belong.**
+>
+> 🆕 Also published: **move-in and New Student Orientation both begin mid-January 2027** — *"Move-in for all spring 2027 admitted students will begin in mid-January"*, *"New Student Orientation for spring 2027 begins in mid-January."* Classes begin **Jan 19**; final transcripts and the housing application are due **Jan 7**.
+
 ## Standing-gated — track, never apply
 
 > [!warning] He fails the standing clause on every one of these *as of application*
@@ -219,6 +263,19 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 > **Bain & Company** publishes **no cycle dates and no deadline** on its live Associate Consultant Intern page, and zero Bain & Company rows appear across 1,196 tracked finance roles. **McKinsey could not be read for a sixth week** — `mckinsey.com` now fails at the connection level alongside `mckinsey.org`; the only findable posting is an undated evergreen *"Business Analyst Intern | Multiple | Rolling"*. **The March 2027 McKinsey date has never been read on a McKinsey page.**
 >
 > ⚠️ **Do not confuse Bain & Company with Bain Capital** — the latter *has* posted a **2028 Real Estate Summer Analyst (Boston, $2,100/week)**, logged in [[Internship-Application-Tracker]]. Different firm, different lane, and one of only two real-estate Summer 2028 seats in existence.
+
+> [!info] Bulge-bracket 2028 status, re-read Dec 6 — three are open, four are not, and one lapsed
+> Not a standing-gate table; recorded here because the "has it posted" question has been wrong in both directions for six weeks.
+>
+> | Firm | Status Dec 6 | Detail |
+> |---|---|---|
+> | **Barclays** | 🟢 **Open, New York, undated** | JR-0000137802 / JR-0000137800. Live Dec 5, active apply button, no closing date |
+> | **Wells Fargo** | 🟢 **Open, New York** | R-588577, *"24 Jan 2027"*. Plus Chicago/DC and California, same date; Houston R-584479 at Dec 14 |
+> | **Citi** | 🟢 **Open, New York** | 261013038, posted Dec 1, close *"Feb 01, 2027"* |
+> | **J.P. Morgan** | ⚠️ **Open, Los Angeles only** | Job 210812896. No New York 2028 IB req found |
+> | **Bank of America** | ❌ Lapsed | Houston Energy, *"Apply by Nov 12, 2026"* |
+> | **Goldman Sachs · Morgan Stanley · UBS** | ⏳ Not posted | Projected early January 2027 by one independent timeline |
+> | **Deutsche Bank** | ⏳ Not posted | Projected early December 2026 — **and Citi's December projection has already come true, so re-check DB weekly** |
 
 > [!warning] No MBB firm has published a Class-of-2029 date
 > A consulting deadline tracker now lists **McKinsey Business Analyst Intern (Class of 2029): "Expected March 2027"** and **BCG Summer Associate (Class of 2029): "Expected June 2027"** — both explicitly projections. **Bain lists nothing for the Class of 2029**; its Associate Consultant Intern entry is Class of 2028 and reads *"Passed (August 31, 2026)."* The McKinsey / Bain / BCG dates circulating under "Class of 2028" (*Mar 29, 2026* · *Mar 29 or Aug 31, 2026* · *Jun 2, 2026*) are the **Summer 2027** cycle and have passed.
@@ -287,6 +344,18 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 > The RBS gate GPA · the recruiting transcript · the weekend-heavy leasing-job conflict · and **case prep for a March 2027 McKinsey deadline**, running January–February, his first six weeks on campus. The ICSC/CREFC memberships add a fifth constraint. **Protect January and February 2027** — which is what both the ARGUS call and the consulting pivot independently concluded.
 
 ---
+
+## Could not verify — Dec 6
+
+> [!warning] Three long-running items and one new one
+> - 🔴 **Whether the immunization record was submitted.** Five days past the deadline, nothing in the mailbox.
+> - 🔴 **ALPFA spring-half portability — 12 days with no reply** since he answered Maria Fernandez on Nov 24 with the admission confirmation, NetID mail and portal screenshot. **Follow up after the Dec 15 financial-aid webinar.**
+> - 🔴 **The TJX start date.** Absent from all eight TJX / First Advantage mails, and **five *"Complete Before First Day - Signature Required"* tasks were still open on Dec 4.** It is the input to the ICSC full-time question and the trigger for the unemployment-claim update.
+> - ⛔ **ICSC's partner-university roster — not published.** No list exists on the public site; see above.
+> - ⛔ **ARGUS Winter 2028 dates and grant deadline — still unpublished.** Zero occurrences of any post-Winter-2027 date across icsc.com. Contact `jdulin@icsc.com`, +1 646 728 3504.
+> - ⛔ **Project Destined Spring 2027 — week 11, the cohort does not exist.** Newest findable anywhere is **Spring 2026** (*"Spring 2026 Commercial Real Estate Virtual Internship Program"*, *"a live, 7-week program"*), plus a Fall 2026 REPE programme on a university board. The mid-December watch window has opened onto nothing. ⚠️ The **$350 stipend** figure remains uncorroborated.
+> - ⛔ **McKinsey Forward / McKinsey cycle dates — seventh week unreachable.** No MBB firm appears on any Class-of-2029 timeline consulted this week. **Bain & Co publishes no cycle date at all.**
+> - 🆕 **A new source worth one pass: `jobs.alpfa.org`.** ALPFA runs its own job board; it indexed J.P. Morgan 2027 CIB requisitions this week. Wrong cycle, real board, and he is already an ALPFA scholarship recipient.
 
 ## Could not verify — Nov 29
 
