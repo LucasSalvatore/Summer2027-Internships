@@ -3,7 +3,7 @@ title: Pipeline Programs — Class of 2029
 type: program-entry
 status: active
 created: 2026-09-27
-updated: 2026-12-06
+updated: 2026-12-13
 tags: [recruiting, pipeline, programs, workshops, networking, class-of-2029]
 related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-2029]]", "[[Rutgers-Transfer-Plan]]", "[[Scholarships]]"]
 ---
@@ -344,6 +344,18 @@ related: ["[[Internship-Application-Tracker]]", "[[Consulting-Pipeline-Class-of-
 > The RBS gate GPA · the recruiting transcript · the weekend-heavy leasing-job conflict · and **case prep for a March 2027 McKinsey deadline**, running January–February, his first six weeks on campus. The ICSC/CREFC memberships add a fifth constraint. **Protect January and February 2027** — which is what both the ARGUS call and the consulting pivot independently concluded.
 
 ---
+
+## Could not verify — Dec 13
+
+> [!danger] Status changes Dec 13
+> - **ICSC NEW YORK (Dec 9–10) has passed.** No membership or registration receipt found. The ICSC and CREFC student memberships are still worth buying before any full-time job; the TJX seasonal role does not trigger *"employed full time."*
+> - **SEO Career — placed on hold Dec 11** (*"unable to extend an offer at this time, we would like to keep your application in consideration"*). If he lands an internship at an SEO partner firm, SEO's survey can still route him into Phase 2.
+> - **ALPFA — he sent Maria Fernandez his Rutgers enrollment verification on Dec 10** (and set up Scarlet Mail). No reply yet. Ball is in ALPFA's court.
+> - **CBRE Investment Management — week 12, verbatim unchanged:** *"Our summer 2027 internship program posting will open in the fall of 2026."* Fall ends ~Dec 21.
+> - **Project Destined Spring 2027 — still no cohort posted anywhere.** Newest is Spring 2026 on Handshake.
+> - **McKinsey / Bain / BCG — no Summer 2028 date published.** Adventis (updated Dec 8) has no MBB rows. GS, MS, UBS, Centerview, Blackstone, KKR all still projected "December 2026 or January 2027".
+> - **Recruiting/Newsletters label — 6th week empty.** Glassdoor alerts are arriving but under a different label; the alert is now retuned to **"Financial Analyst, New Brunswick"** (good) but returns full-time roles, not internships. **SCALIS not yet routed to Gmail — pending redirect.**
+> - **Rutgers immunization record — still no receipt.** 12 days past Dec 1.
 
 ## Could not verify — Dec 6
 
