@@ -3,7 +3,7 @@ title: Internship Application Tracker
 type: internship-tracker
 status: active
 created: 2026-09-27
-updated: 2026-12-06
+updated: 2026-12-13
 tags: [recruiting, internships, tracker, class-of-2029]
 related: ["[[Pipeline-Programs-Class-of-2029]]", "[[Consulting-Pipeline-Class-of-2029]]", "[[Rutgers-Transfer-Plan]]"]
 ---
@@ -190,6 +190,22 @@ Ordered by urgency. Every entry's eligibility sentence has been read; the quoted
 | 17 | **Apollo — 2027 Sophomore Summer Analyst** (NY / Austin / El Segundo) | PE | None stated | *"Pursuing a Bachelor's degree (**Class of 2029**)"* — his class exactly. But the title says "Sophomore" and the placement line says "rising juniors"; real estate not among listed teams. | 🟡 Ambiguous — behind the rest |
 | 18 | **Regional RIAs & private banks (NJ/NY)** | Wealth management | Rolling | — | 🟡 Life & health producer licence is a real credential here |
 
+### New and verified this week — Dec 13
+
+| Firm / Role | Field | Deadline | Eligibility as written | Verdict |
+|---|---|---|---|---|
+| 🆕 **Deutsche Bank — Internship Program, Investment Bank: Capital Markets, New York, 2028** · and **Investment Bank: Coverage, New York, 2028** | IB | 🔴 **Dec 21, 2026, 9:00 AM EST** — *"The application deadline for this role is December 21, 2026 at 9AM EST."* Recruitment began Dec 2, 2026 | Band (university relays of DB's posting, Kelley + Villanova): complete all studies *"between December 1, 2028 and July 31, 2029."* **No year-of-study wording.** Requires US work authorization without sponsorship. ⚠️ DB rule: apply to **one role in one country**. | 🟢 **★ Fourth NY bulge-bracket seat, and the shortest clock on the board.** Firm ATS not read directly — relays only. Pick Coverage *or* Capital Markets, not both |
+| 🆕 **Rothschild & Co — US 2028 Global Advisory Summer Analyst, Global Markets Solutions, New York** | ECM / private capital | **Jan 1, 2027** — *"The application deadline is January 1, 2027."* (firm page) | *"Current enrollment in an undergraduate degree program with an anticipated graduation date no later than May 2029"* | 🟢 Eligible. **A dated Rothschild NY req — the generalist req stays undated/rolling** |
+| 🆕 **Moelis & Company — 2028 Summer Analyst, New York** (Generalist, Capital Markets, Life Sciences, 4× Private Capital Advisory) | IB | **Jan 3, 2027** (aggregators: Nabla Careers, Superday AI updated Dec 6). LA/SF **Dec 15**; Houston closed early | *"Currently enrolled in a four-year undergraduate college or university."* · *"Expected graduation date between December 2028 and July 2029."* (Nabla relay) · Suited assessment required, one application | 🟢 Eligible. ⚠️ **Firm's own portal not read** — moelis.com points to an external site this scan could not open |
+| 🆕 **Guggenheim Securities — 2028 IB Summer Analyst, New York** (Private Capital Solutions; Structured Products Origination) | IB / private capital | None listed (opened Dec 2 per WallStreetSmart tracker) | **Band unread.** | 🟡 Watch list — read the band before applying |
+| 🆕 **SEO Career** | Pipeline | — | Dec 11: *"Your application has been placed on hold. While we are unable to extend an offer at this time, we would like to keep your application in consideration."* | ⏸ **On hold, not an offer.** Moves out of "submitted, awaiting" |
+
+> [!success] Re-confirmed live this week
+> **Barclays** JR-0000137802 (captured live Dec 12, still undated) · **Wells Fargo R-588577** NY (*"24 Jan 2027"*) · **Rothschild generalist** (*"Applications are reviewed on a rolling basis"*) · **Citi 261013038** (tracker: opened Dec 2, Feb 1).
+
+> [!danger] No application confirmations in the mailbox, Dec 6–13
+> No receipt from Barclays, Wells Fargo, Citi, Houlihan Lokey, Ardian, PWP or ICSC. If any were submitted, log them here — the file can only see email.
+
 ### New and verified this week — Dec 6
 
 Every band below was read on the employer's own system unless the row says otherwise.
@@ -226,6 +242,8 @@ Every band below was read on the employer's own system unless the row says other
 **The three New York bulge-bracket seats are the top of this list and they belong in one sitting.**
 
 - [ ] 🔴 **Rutgers immunization record — OVERDUE since Dec 1.** Not an application. Submit through the Student Immunization Portal today and email `rutransfer@admissions.rutgers.edu` to confirm receipt.
+- [ ] 🔴 🆕 **Deutsche Bank — 2028 Internship Program, New York (Coverage OR Capital Markets — one role only), by Dec 21, 9:00 AM EST.** Added Dec 13. Band Dec 1, 2028 – Jul 31, 2029.
+- [ ] 🟢 🆕 **Rothschild — Global Markets Solutions NY, by Jan 1, 2027** · **Moelis NY, by Jan 3, 2027** (Suited assessment). Added Dec 13.
 - [ ] 🔴 **Barclays — Banking Analyst 2028, New York: Coverage/M&A (JR-0000137802) and Capital Markets (JR-0000137800).** Still undated, confirmed live Dec 5. **Highest-value single item on the list and the only one that can vanish without warning.**
 - [ ] 🔴 **Wells Fargo — 2028 IB Summer Internship, NEW YORK (R-588577), by Jan 24, 2027.** On-geography, band exact, no standing clause, $2,115/week.
 - [ ] 🔴 **Citi — Banking · IB Summer Analyst, New York 2028 (req 261013038), by Feb 1, 2027.** Band exact; preferred GPA 3.5 and he is at ~3.52.
@@ -251,7 +269,7 @@ Every band below was read on the employer's own system unless the row says other
 - [ ] ~~Ardea Partners~~ ❌ **Deadline passed Dec 1 unused.**
 - [ ] ~~Perella Weinberg Restructuring (opp 1124)~~ ❌ **Deadline passed Dec 1 unused.**
 - [ ] ~~Jefferies~~ ❌ CLOSED Nov 29.
-- [x] ✅ **Evercore — SUBMITTED Nov 15** (app 816347) · ✅ **Raine Group — SUBMITTED Nov 19** · ✅ **SEO Career — SUBMITTED Nov 22** · ✅ **HNIP Summer 2027 — SUBMITTED Nov 5**
+- [x] ✅ **Evercore — SUBMITTED Nov 15** (app 816347) · ✅ **Raine Group — SUBMITTED Nov 19** · ⏸ **SEO Career — ON HOLD Dec 11** · ✅ **HNIP Summer 2027 — SUBMITTED Nov 5**
 
 > [!success] SEO Career is in — and it is the first item to leave this queue by being completed rather than by closing
 > Confirmation in the mailbox, **Nov 22**: *"Thank you for your interest in SEO Career. We are reviewing your submission, please allow 6-8 weeks for a response. In the meantime, be sure to set SEO (@seo-usa.org) as a safe-sender."* Response window therefore runs to **early-to-mid January 2027**. The ALPFA MSU GroupMe warning about one application per email address is now spent — if a second attempt is ever needed it must come from a different address.
@@ -405,6 +423,8 @@ Verified not eligible, not posted, or no longer live. Logged so the weekly scan 
 
 | Firm / Role | Why it's out |
 |---|---|
+| 🔴 **ICSC NEW YORK 2026 (Dec 9–10)** | ❌ **Passed.** No ICSC membership or registration receipt in the mailbox. Membership itself is still worth buying for 2027 events. |
+| 🔴 **Moelis — 2028 Summer Analyst, Houston** | ❌ Closed early, by Nov 22, per Superday AI (posting had said Dec 14). NY runs to Jan 3. |
 | 🔴 **Ardea Partners — 2028 NY Summer Internship** | ❌ **Deadline passed Dec 1, 2026, 5:00 PM ET, unused.** Band was firm-confirmed in-band (*"graduation date between December 2028 and July 2029"*) and the item sat at the top of the queue in red for three weeks. **No Ardea confirmation exists in the mailbox.** Non-rolling and non-recoverable. |
 | 🔴 **Perella Weinberg — 2028 Restructuring Advisory Summer Analyst, New York (opp 1124)** | ❌ **Deadline passed Dec 1, 2026, 11:55 PM ET, unused.** Band was firm-confirmed in-band on PWP's own ATS (*"Completing an undergraduate degree between December 2028 - June 2029"*) the week before it closed. ✅ **US Advisory (opp 1123) is still open to Jan 5, 2027 on the same login — that is the recovery path.** |
 | 🔴 **Jefferies — 2028 IB Summer Analyst, New York (all groups)** | ❌ **CLOSED, verified Nov 29 on Jefferies' own ATS (req 2032): *"This opportunity is closed to applications."*** He was eligible throughout — *"You MUST be graduating from December 2028 to June 2029"* — and never applied. No deadline was ever published; it shut on volume. **And the recommended 2028 Real Estate, Gaming & Lodging New York req does not exist** — live 2028 NY groups are LP Advisory (2056), Municipals (2028), Israel Coverage (2030), Private Fund Advisory (2050); the only REGL req is the **2027** Summer Associate (1905). **The most expensive entry on this table. Do not re-check; learn from it.** |
